@@ -1,0 +1,19 @@
+html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ site_info.title }}</title>
+</head>
+<body>
+    {% if site_info %}
+        <img src="{{ site_info.logo.url }}" alt="Логотип" width="150">
+        <h1>{{ site_info.title }}</h1>
+        <p>{{ site_info.description }}</p>
+        <p>Телефон: {{ +996700123456 }}</p>
+        <p>Email: {{ contact@webmaster.kg }}</p>
+        <p>Адрес: {{ г.Ош, ул. Масалиева, 45 }}</p>
+    {% else %}
+        <p>Информация о сайте</p>
+    {% endif %}
+</body>
+</html>
